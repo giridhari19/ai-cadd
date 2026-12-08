@@ -1,0 +1,15 @@
+rank        name             pose       energy          CNNscore      CNNaffinity         CNN_VS         CNNaff_variance
+26	Equol_CID_91469_out	3	-8.08766	0.7889034152	6.4124560356	5.0588083267	0.2519128323
+13	4-HYDROXY-9549223	7	-7.39375	0.6726754308	6.1977219582	4.1690554619	0.0563894995
+
+equol:
+pose 3 is evaluated due to best combo of energy and CNNscore
+1x strong C-D hydrophobic interaction 1xweak
+1x strong C-D hydrogen bond with entrance Lys15
+
+4-Hydroxy:
+pose 0 and 7 are evaluated 0-best cnnscore with good enough energy, pose 7-best energy with good enough cnnscore
+pose 0: 3x strong hydrophobic C-D bond
+pose 7: 1x string hydrophic C-D 2x weak, strong pi cation bond with entrance lys15
+
+pose 7 of 4-Hydroxy & pose 3 of equol are taken to test stability of the interactions.

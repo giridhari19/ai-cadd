@@ -1,0 +1,22 @@
+Prediction of noncovalent interactions for PDB structure 11__BISPHENOL_A_CID_POSE_2_COMPLEX_PROTEIN
+===================================================================================================
+Created on 2026/12/03 using PLIP v3.0.1
+
+If you are using PLIP in your work, please cite:
+Schake,P. Bolz,SN. et al. PLIP 2025: introducing protein–protein interactions to the protein–ligand interaction profiler. Nucl. Acids Res. (10 May 2025), gkaf361. doi: 10.1093/nar/gkaf361
+Analysis was done on model 1.
+
+UNL:Z:1 (UNL) - SMALLMOLECULE
+-----------------------------
+Interacting chain(s): C
+
+
+**Hydrogen Bonds**
++-------+---------+----------+-----------+-------------+--------------+-----------+----------+----------+-----------+-----------+----------+-----------+-------------+--------------+------------------------+------------------------+
+| RESNR | RESTYPE | RESCHAIN | RESNR_LIG | RESTYPE_LIG | RESCHAIN_LIG | SIDECHAIN | DIST_H-A | DIST_D-A | DON_ANGLE | PROTISDON | DONORIDX | DONORTYPE | ACCEPTORIDX | ACCEPTORTYPE | LIGCOO                 | PROTCOO                | 
++=======+=========+==========+===========+=============+==============+===========+==========+==========+===========+===========+==========+===========+=============+==============+========================+========================+
+| 15    | LYS     | C        | 1         | UNL         | Z            | True      | 3.06     | 3.56     | 112.60    | True      | 3636     | N3+       | 7083        | O3           | 0.875, -1.149, -34.911 | 3.301, -0.734, -32.332 | 
++-------+---------+----------+-----------+-------------+--------------+-----------+----------+----------+-----------+-----------+----------+-----------+-------------+--------------+------------------------+------------------------+
+
+
+

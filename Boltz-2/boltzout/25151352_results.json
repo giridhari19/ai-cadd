@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.079356302972883,
+        "input_preparation_time_seconds": 0.07681126613169909,
+        "dataloader_setup_time_seconds": 0.020377913024276495,
+        "model_inference_time_seconds": 9.685491202864796,
+        "postprocessing_time_seconds": 0.0012973989360034466,
+        "affinity_prediction_time_seconds": 10.293887314852327,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8835042119026184
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.9296875
+            ],
+            "affinity_probability_binary": [
+                0.408203125
+            ],
+            "model_1_affinity_pred_value": [
+                -0.9296875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.408203125
+            ],
+            "model_2_affinity_pred_value": [
+                -0.9296875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.408203125
+            ],
+            "affinity_pic50": [
+                9.452093750000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8912582993507385
+    ],
+    "iptm_scores": [
+        0.8728147745132446
+    ],
+    "ligand_iptm_scores": [
+        0.9066586494445801
+    ],
+    "protein_iptm_scores": [
+        0.870334267616272
+    ],
+    "complex_plddt_scores": [
+        0.886176586151123
+    ],
+    "complex_iplddt_scores": [
+        0.8942411541938782
+    ],
+    "complex_pde_scores": [
+        0.6331079602241516
+    ],
+    "complex_ipde_scores": [
+        1.4704586267471313
+    ],
+    "chains_ptm_scores": [
+        0.9643945097923279,
+        0.9637318849563599,
+        0.9616057872772217,
+        0.9658852815628052,
+        0.8803390860557556
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9643945097923279,
+                "1": 0.8889724612236023,
+                "2": 0.8693355917930603,
+                "3": 0.8700539469718933,
+                "4": 0.5972026586532593
+            },
+            "1": {
+                "0": 0.8954014182090759,
+                "1": 0.9637318849563599,
+                "2": 0.8608907461166382,
+                "3": 0.8108792901039124,
+                "4": 0.5198691487312317
+            },
+            "2": {
+                "0": 0.870693027973175,
+                "1": 0.8580546975135803,
+                "2": 0.9616057872772217,
+                "3": 0.9011178612709045,
+                "4": 0.6110377907752991
+            },
+            "3": {
+                "0": 0.873887836933136,
+                "1": 0.8102309107780457,
+                "2": 0.9056278467178345,
+                "3": 0.9658852815628052,
+                "4": 0.5304860472679138
+            },
+            "4": {
+                "0": 0.9054033160209656,
+                "1": 0.8638492822647095,
+                "2": 0.9066586494445801,
+                "3": 0.8741692900657654,
+                "4": 0.8803390860557556
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Pexidartinib"
+}

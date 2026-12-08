@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.049094079993665,
+        "input_preparation_time_seconds": 0.1355373696424067,
+        "dataloader_setup_time_seconds": 0.02105850912630558,
+        "model_inference_time_seconds": 9.444635518826544,
+        "postprocessing_time_seconds": 0.001340051181614399,
+        "affinity_prediction_time_seconds": 10.444901087321341,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.862198531627655
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                1.328125
+            ],
+            "affinity_probability_binary": [
+                0.328125
+            ],
+            "model_1_affinity_pred_value": [
+                1.328125
+            ],
+            "model_1_affinity_probability_binary": [
+                0.328125
+            ],
+            "model_2_affinity_pred_value": [
+                1.328125
+            ],
+            "model_2_affinity_probability_binary": [
+                0.328125
+            ],
+            "affinity_pic50": [
+                6.3724375
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8436025977134705
+    ],
+    "iptm_scores": [
+        0.8171568512916565
+    ],
+    "ligand_iptm_scores": [
+        0.8840258121490479
+    ],
+    "protein_iptm_scores": [
+        0.8123250007629395
+    ],
+    "complex_plddt_scores": [
+        0.873458981513977
+    ],
+    "complex_iplddt_scores": [
+        0.868765652179718
+    ],
+    "complex_pde_scores": [
+        0.7854064106941223
+    ],
+    "complex_ipde_scores": [
+        1.8657020330429077
+    ],
+    "chains_ptm_scores": [
+        0.9487762451171875,
+        0.9404062628746033,
+        0.9363619089126587,
+        0.9395435452461243,
+        0.8699860572814941
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9487762451171875,
+                "1": 0.8751622438430786,
+                "2": 0.7930997610092163,
+                "3": 0.8153612613677979,
+                "4": 0.6151551008224487
+            },
+            "1": {
+                "0": 0.8709504008293152,
+                "1": 0.9404062628746033,
+                "2": 0.7674955725669861,
+                "3": 0.802802324295044,
+                "4": 0.5384264588356018
+            },
+            "2": {
+                "0": 0.7879416942596436,
+                "1": 0.7683275938034058,
+                "2": 0.9363619089126587,
+                "3": 0.852662980556488,
+                "4": 0.5378074645996094
+            },
+            "3": {
+                "0": 0.7982203960418701,
+                "1": 0.796578049659729,
+                "2": 0.8555829524993896,
+                "3": 0.9395435452461243,
+                "4": 0.5946587920188904
+            },
+            "4": {
+                "0": 0.8840258121490479,
+                "1": 0.83449786901474,
+                "2": 0.8225756883621216,
+                "3": 0.8745473027229309,
+                "4": 0.8699860572814941
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "(6R)-Folinic acid"
+}

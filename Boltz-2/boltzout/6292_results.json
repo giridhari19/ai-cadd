@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.604314886964858,
+        "input_preparation_time_seconds": 0.05918150069192052,
+        "dataloader_setup_time_seconds": 0.02045532874763012,
+        "model_inference_time_seconds": 9.371115342713892,
+        "postprocessing_time_seconds": 0.0012044277973473072,
+        "affinity_prediction_time_seconds": 10.15084989881143,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8579307794570923
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.77734375
+            ],
+            "affinity_probability_binary": [
+                0.49609375
+            ],
+            "model_1_affinity_pred_value": [
+                -0.77734375
+            ],
+            "model_1_affinity_probability_binary": [
+                0.49609375
+            ],
+            "model_2_affinity_pred_value": [
+                -0.77734375
+            ],
+            "model_2_affinity_probability_binary": [
+                0.49609375
+            ],
+            "affinity_pic50": [
+                9.244296875
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8504436016082764
+    ],
+    "iptm_scores": [
+        0.8215489387512207
+    ],
+    "ligand_iptm_scores": [
+        0.9373234510421753
+    ],
+    "protein_iptm_scores": [
+        0.8159211874008179
+    ],
+    "complex_plddt_scores": [
+        0.8670262694358826
+    ],
+    "complex_iplddt_scores": [
+        0.8585807681083679
+    ],
+    "complex_pde_scores": [
+        0.652438759803772
+    ],
+    "complex_ipde_scores": [
+        1.4471633434295654
+    ],
+    "chains_ptm_scores": [
+        0.9432598352432251,
+        0.9472419023513794,
+        0.9404048919677734,
+        0.9497591853141785,
+        0.9558438062667847
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9432598352432251,
+                "1": 0.8548385500907898,
+                "2": 0.7782287001609802,
+                "3": 0.8143925070762634,
+                "4": 0.6707241535186768
+            },
+            "1": {
+                "0": 0.8625462651252747,
+                "1": 0.9472419023513794,
+                "2": 0.771878719329834,
+                "3": 0.7989914417266846,
+                "4": 0.6097948551177979
+            },
+            "2": {
+                "0": 0.7832962274551392,
+                "1": 0.760653018951416,
+                "2": 0.9404048919677734,
+                "3": 0.8426857590675354,
+                "4": 0.6036597490310669
+            },
+            "3": {
+                "0": 0.821067750453949,
+                "1": 0.7935380935668945,
+                "2": 0.8477528095245361,
+                "3": 0.9497591853141785,
+                "4": 0.6774594783782959
+            },
+            "4": {
+                "0": 0.9373234510421753,
+                "1": 0.8931244611740112,
+                "2": 0.8725686073303223,
+                "3": 0.928207516670227,
+                "4": 0.9558438062667847
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Methaqualone"
+}

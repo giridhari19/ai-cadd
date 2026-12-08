@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.429367901291698,
+        "input_preparation_time_seconds": 0.06898443633690476,
+        "dataloader_setup_time_seconds": 0.020545050036162138,
+        "model_inference_time_seconds": 9.180383076891303,
+        "postprocessing_time_seconds": 0.0012265099212527275,
+        "affinity_prediction_time_seconds": 10.156697996892035,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8825510144233704
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.27734375
+            ],
+            "affinity_probability_binary": [
+                0.5703125
+            ],
+            "model_1_affinity_pred_value": [
+                -0.27734375
+            ],
+            "model_1_affinity_probability_binary": [
+                0.5703125
+            ],
+            "model_2_affinity_pred_value": [
+                -0.27734375
+            ],
+            "model_2_affinity_probability_binary": [
+                0.5703125
+            ],
+            "affinity_pic50": [
+                8.562296875000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9431434869766235
+    ],
+    "iptm_scores": [
+        0.9327587485313416
+    ],
+    "ligand_iptm_scores": [
+        0.952642560005188
+    ],
+    "protein_iptm_scores": [
+        0.9339473247528076
+    ],
+    "complex_plddt_scores": [
+        0.8699990510940552
+    ],
+    "complex_iplddt_scores": [
+        0.8430697321891785
+    ],
+    "complex_pde_scores": [
+        0.42382803559303284
+    ],
+    "complex_ipde_scores": [
+        0.8049067258834839
+    ],
+    "chains_ptm_scores": [
+        0.9785646796226501,
+        0.9780659675598145,
+        0.9788727164268494,
+        0.9790899157524109,
+        0.944331169128418
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9785646796226501,
+                "1": 0.9533775448799133,
+                "2": 0.9157989025115967,
+                "3": 0.9394645690917969,
+                "4": 0.5711382627487183
+            },
+            "1": {
+                "0": 0.9537665843963623,
+                "1": 0.9780659675598145,
+                "2": 0.9425177574157715,
+                "3": 0.9064422845840454,
+                "4": 0.47617319226264954
+            },
+            "2": {
+                "0": 0.9062265157699585,
+                "1": 0.9450374245643616,
+                "2": 0.9788727164268494,
+                "3": 0.9564233422279358,
+                "4": 0.43989333510398865
+            },
+            "3": {
+                "0": 0.9367354512214661,
+                "1": 0.9132270812988281,
+                "2": 0.957156240940094,
+                "3": 0.9790899157524109,
+                "4": 0.5391203761100769
+            },
+            "4": {
+                "0": 0.952642560005188,
+                "1": 0.9175257682800293,
+                "2": 0.9128258228302002,
+                "3": 0.9422178864479065,
+                "4": 0.944331169128418
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Equol"
+}

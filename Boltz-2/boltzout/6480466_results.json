@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.95212868321687,
+        "input_preparation_time_seconds": 0.17217832198366523,
+        "dataloader_setup_time_seconds": 0.019799313973635435,
+        "model_inference_time_seconds": 9.420716053806245,
+        "postprocessing_time_seconds": 0.0012043262831866741,
+        "affinity_prediction_time_seconds": 10.336374870035797,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8365478515625
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.06640625
+            ],
+            "affinity_probability_binary": [
+                0.4453125
+            ],
+            "model_1_affinity_pred_value": [
+                -0.06640625
+            ],
+            "model_1_affinity_probability_binary": [
+                0.4453125
+            ],
+            "model_2_affinity_pred_value": [
+                -0.06640625
+            ],
+            "model_2_affinity_probability_binary": [
+                0.4453125
+            ],
+            "affinity_pic50": [
+                8.274578125000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8081064224243164
+    ],
+    "iptm_scores": [
+        0.7669990658760071
+    ],
+    "ligand_iptm_scores": [
+        0.8443679213523865
+    ],
+    "protein_iptm_scores": [
+        0.7607223391532898
+    ],
+    "complex_plddt_scores": [
+        0.8539350628852844
+    ],
+    "complex_iplddt_scores": [
+        0.8218442797660828
+    ],
+    "complex_pde_scores": [
+        0.8507275581359863
+    ],
+    "complex_ipde_scores": [
+        2.058382272720337
+    ],
+    "chains_ptm_scores": [
+        0.946472704410553,
+        0.9446752071380615,
+        0.9475225210189819,
+        0.943821132183075,
+        0.800412118434906
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.946472704410553,
+                "1": 0.8156054615974426,
+                "2": 0.7904102802276611,
+                "3": 0.724961519241333,
+                "4": 0.35298609733581543
+            },
+            "1": {
+                "0": 0.8128365278244019,
+                "1": 0.9446752071380615,
+                "2": 0.7259699106216431,
+                "3": 0.7766541242599487,
+                "4": 0.3824796676635742
+            },
+            "2": {
+                "0": 0.7883598208427429,
+                "1": 0.7278566956520081,
+                "2": 0.9475225210189819,
+                "3": 0.8073363304138184,
+                "4": 0.3885844051837921
+            },
+            "3": {
+                "0": 0.7241271138191223,
+                "1": 0.7796187996864319,
+                "2": 0.8044033050537109,
+                "3": 0.943821132183075,
+                "4": 0.3525497317314148
+            },
+            "4": {
+                "0": 0.8392850160598755,
+                "1": 0.8443679213523865,
+                "2": 0.8419665694236755,
+                "3": 0.8339333534240723,
+                "4": 0.800412118434906
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Delamanid"
+}

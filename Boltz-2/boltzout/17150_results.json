@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.849390604067594,
+        "input_preparation_time_seconds": 0.11514794314280152,
+        "dataloader_setup_time_seconds": 0.020406121853739023,
+        "model_inference_time_seconds": 9.4895055196248,
+        "postprocessing_time_seconds": 0.0012357900850474834,
+        "affinity_prediction_time_seconds": 10.221402407158166,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.880057156085968
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                0.0703125
+            ],
+            "affinity_probability_binary": [
+                0.330078125
+            ],
+            "model_1_affinity_pred_value": [
+                0.0703125
+            ],
+            "model_1_affinity_probability_binary": [
+                0.330078125
+            ],
+            "model_2_affinity_pred_value": [
+                0.0703125
+            ],
+            "model_2_affinity_probability_binary": [
+                0.330078125
+            ],
+            "affinity_pic50": [
+                8.08809375
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9275777339935303
+    ],
+    "iptm_scores": [
+        0.921539306640625
+    ],
+    "ligand_iptm_scores": [
+        0.9058084487915039
+    ],
+    "protein_iptm_scores": [
+        0.9227625131607056
+    ],
+    "complex_plddt_scores": [
+        0.8696866035461426
+    ],
+    "complex_iplddt_scores": [
+        0.8360779285430908
+    ],
+    "complex_pde_scores": [
+        0.6341971158981323
+    ],
+    "complex_ipde_scores": [
+        1.3066024780273438
+    ],
+    "chains_ptm_scores": [
+        0.9558043479919434,
+        0.9548043608665466,
+        0.9541304707527161,
+        0.9568395614624023,
+        0.9087607860565186
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9558043479919434,
+                "1": 0.9344752430915833,
+                "2": 0.9267125129699707,
+                "3": 0.9175097346305847,
+                "4": 0.4944816529750824
+            },
+            "1": {
+                "0": 0.9341446161270142,
+                "1": 0.9548043608665466,
+                "2": 0.9179213643074036,
+                "3": 0.9252213835716248,
+                "4": 0.3936702609062195
+            },
+            "2": {
+                "0": 0.9258102774620056,
+                "1": 0.9170619249343872,
+                "2": 0.9541304707527161,
+                "3": 0.9310553073883057,
+                "4": 0.4904400408267975
+            },
+            "3": {
+                "0": 0.920123815536499,
+                "1": 0.9268203377723694,
+                "2": 0.9333665370941162,
+                "3": 0.9568395614624023,
+                "4": 0.39401158690452576
+            },
+            "4": {
+                "0": 0.9058084487915039,
+                "1": 0.8948455452919006,
+                "2": 0.8962796330451965,
+                "3": 0.8867513537406921,
+                "4": 0.9087607860565186
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Formebolone"
+}

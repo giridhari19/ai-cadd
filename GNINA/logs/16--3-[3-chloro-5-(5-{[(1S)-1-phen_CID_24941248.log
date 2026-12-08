@@ -1,0 +1,28 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: gnina -r 4HIQ.pdb -l sdfs/16--3-[3-chloro-5-(5-{[(1S)-1-phen_CID_24941248.sdf --autobox_ligand o--AG10.sdf --autobox_add 10 --cnn_scoring refinement --exhaustiveness 32 -o docked/16--3-[3-chloro-5-(5-{[(1S)-1-phen_CID_24941248_out.sdf --seed 320 --log logs/16--3-[3-chloro-5-(5-{[(1S)-1-phen_CID_24941248.log
+Using random seed: 320
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1       13.06        0.96       0.6085      7.257
+    2       24.57        2.36       0.5977      6.675
+    3       40.97        1.58       0.5379      6.584
+    4       23.84        4.56       0.5178      7.029
+    5       27.56       -1.02       0.4703      6.966
+    6       20.05        8.50       0.4628      7.086
+    7       57.01        1.02       0.4182      6.891
+    8       33.76        1.17       0.3933      6.789
+    9       57.30        1.15       0.3802      6.421

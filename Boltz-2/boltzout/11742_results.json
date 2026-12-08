@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.30570496385917,
+        "input_preparation_time_seconds": 0.057931937742978334,
+        "dataloader_setup_time_seconds": 0.01986973686143756,
+        "model_inference_time_seconds": 9.209993233904243,
+        "postprocessing_time_seconds": 0.0012654028832912445,
+        "affinity_prediction_time_seconds": 10.014999856706709,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8834617733955383
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.455078125
+            ],
+            "affinity_probability_binary": [
+                0.77734375
+            ],
+            "model_1_affinity_pred_value": [
+                -0.455078125
+            ],
+            "model_1_affinity_probability_binary": [
+                0.77734375
+            ],
+            "model_2_affinity_pred_value": [
+                -0.455078125
+            ],
+            "model_2_affinity_probability_binary": [
+                0.77734375
+            ],
+            "affinity_pic50": [
+                8.8047265625
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9115779995918274
+    ],
+    "iptm_scores": [
+        0.8976485133171082
+    ],
+    "ligand_iptm_scores": [
+        0.9410536885261536
+    ],
+    "protein_iptm_scores": [
+        0.8958622217178345
+    ],
+    "complex_plddt_scores": [
+        0.8799150586128235
+    ],
+    "complex_iplddt_scores": [
+        0.9013068675994873
+    ],
+    "complex_pde_scores": [
+        0.542925238609314
+    ],
+    "complex_ipde_scores": [
+        1.1963272094726562
+    ],
+    "chains_ptm_scores": [
+        0.9676420092582703,
+        0.9635978937149048,
+        0.9644110202789307,
+        0.9630894064903259,
+        0.9229260087013245
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9676420092582703,
+                "1": 0.9153343439102173,
+                "2": 0.8984235525131226,
+                "3": 0.8934051990509033,
+                "4": 0.44239237904548645
+            },
+            "1": {
+                "0": 0.91657555103302,
+                "1": 0.9635978937149048,
+                "2": 0.8704823851585388,
+                "3": 0.894274890422821,
+                "4": 0.37095531821250916
+            },
+            "2": {
+                "0": 0.8982129096984863,
+                "1": 0.8703780770301819,
+                "2": 0.9644110202789307,
+                "3": 0.9187051653862,
+                "4": 0.3724081516265869
+            },
+            "3": {
+                "0": 0.8897051811218262,
+                "1": 0.8931225538253784,
+                "2": 0.9172656536102295,
+                "3": 0.9630894064903259,
+                "4": 0.44204020500183105
+            },
+            "4": {
+                "0": 0.9410536885261536,
+                "1": 0.917740523815155,
+                "2": 0.9160738587379456,
+                "3": 0.9350600838661194,
+                "4": 0.9229260087013245
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "p-Cumylphenol"
+}

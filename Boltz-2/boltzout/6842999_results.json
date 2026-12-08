@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.917722284793854,
+        "input_preparation_time_seconds": 0.0631524259224534,
+        "dataloader_setup_time_seconds": 0.020557173062115908,
+        "model_inference_time_seconds": 9.514123989734799,
+        "postprocessing_time_seconds": 0.0013764048926532269,
+        "affinity_prediction_time_seconds": 10.31660531181842,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8670691847801208
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                1.90625
+            ],
+            "affinity_probability_binary": [
+                0.44140625
+            ],
+            "model_1_affinity_pred_value": [
+                1.90625
+            ],
+            "model_1_affinity_probability_binary": [
+                0.44140625
+            ],
+            "model_2_affinity_pred_value": [
+                1.90625
+            ],
+            "model_2_affinity_probability_binary": [
+                0.44140625
+            ],
+            "affinity_pic50": [
+                5.583875000000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9287456274032593
+    ],
+    "iptm_scores": [
+        0.9161357283592224
+    ],
+    "ligand_iptm_scores": [
+        0.9094944596290588
+    ],
+    "protein_iptm_scores": [
+        0.9166638851165771
+    ],
+    "complex_plddt_scores": [
+        0.8548025488853455
+    ],
+    "complex_iplddt_scores": [
+        0.8343793749809265
+    ],
+    "complex_pde_scores": [
+        0.49967527389526367
+    ],
+    "complex_ipde_scores": [
+        0.9977536201477051
+    ],
+    "chains_ptm_scores": [
+        0.9702984094619751,
+        0.9674298167228699,
+        0.9651588201522827,
+        0.9686581492424011,
+        0.9112759232521057
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9702984094619751,
+                "1": 0.9367983341217041,
+                "2": 0.9076311588287354,
+                "3": 0.917851448059082,
+                "4": 0.43112632632255554
+            },
+            "1": {
+                "0": 0.9357932209968567,
+                "1": 0.9674298167228699,
+                "2": 0.9084194898605347,
+                "3": 0.9005733132362366,
+                "4": 0.3381878435611725
+            },
+            "2": {
+                "0": 0.9046976566314697,
+                "1": 0.9045992493629456,
+                "2": 0.9651588201522827,
+                "3": 0.9339050054550171,
+                "4": 0.3477131724357605
+            },
+            "3": {
+                "0": 0.9186934232711792,
+                "1": 0.902435839176178,
+                "2": 0.9378931522369385,
+                "3": 0.9686581492424011,
+                "4": 0.4408305883407593
+            },
+            "4": {
+                "0": 0.9094944596290588,
+                "1": 0.8799845576286316,
+                "2": 0.8827633857727051,
+                "3": 0.9012625217437744,
+                "4": 0.9112759232521057
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Nifurtimox"
+}

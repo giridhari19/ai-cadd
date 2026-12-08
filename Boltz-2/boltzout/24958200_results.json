@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.91621554782614,
+        "input_preparation_time_seconds": 0.08480653772130609,
+        "dataloader_setup_time_seconds": 0.02057479089125991,
+        "model_inference_time_seconds": 9.435341204982251,
+        "postprocessing_time_seconds": 0.0013551879674196243,
+        "affinity_prediction_time_seconds": 10.372175901196897,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.888829231262207
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.546875
+            ],
+            "affinity_probability_binary": [
+                0.73828125
+            ],
+            "model_1_affinity_pred_value": [
+                -0.546875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.73828125
+            ],
+            "model_2_affinity_pred_value": [
+                -0.546875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.73828125
+            ],
+            "affinity_pic50": [
+                8.929937500000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9119588136672974
+    ],
+    "iptm_scores": [
+        0.8956523537635803
+    ],
+    "ligand_iptm_scores": [
+        0.908918559551239
+    ],
+    "protein_iptm_scores": [
+        0.8973497748374939
+    ],
+    "complex_plddt_scores": [
+        0.8871234655380249
+    ],
+    "complex_iplddt_scores": [
+        0.8599867224693298
+    ],
+    "complex_pde_scores": [
+        0.5699864625930786
+    ],
+    "complex_ipde_scores": [
+        1.2714557647705078
+    ],
+    "chains_ptm_scores": [
+        0.9701302647590637,
+        0.9660219550132751,
+        0.9663952589035034,
+        0.9669975638389587,
+        0.892378032207489
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9701302647590637,
+                "1": 0.913457453250885,
+                "2": 0.8856152892112732,
+                "3": 0.8944501280784607,
+                "4": 0.5297404527664185
+            },
+            "1": {
+                "0": 0.91363126039505,
+                "1": 0.9660219550132751,
+                "2": 0.896187424659729,
+                "3": 0.8750290274620056,
+                "4": 0.4138307571411133
+            },
+            "2": {
+                "0": 0.8816282749176025,
+                "1": 0.8938673138618469,
+                "2": 0.9663952589035034,
+                "3": 0.9114834070205688,
+                "4": 0.4455629885196686
+            },
+            "3": {
+                "0": 0.8942313194274902,
+                "1": 0.8767937421798706,
+                "2": 0.9133477807044983,
+                "3": 0.9669975638389587,
+                "4": 0.5005565285682678
+            },
+            "4": {
+                "0": 0.908918559551239,
+                "1": 0.8718347549438477,
+                "2": 0.8687058091163635,
+                "3": 0.8830861449241638,
+                "4": 0.892378032207489
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Niraparib"
+}

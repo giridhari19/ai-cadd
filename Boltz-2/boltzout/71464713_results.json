@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.026059527881444,
+        "input_preparation_time_seconds": 0.06942213512957096,
+        "dataloader_setup_time_seconds": 0.01986407395452261,
+        "model_inference_time_seconds": 9.60733023704961,
+        "postprocessing_time_seconds": 0.0013073738664388657,
+        "affinity_prediction_time_seconds": 10.326432161033154,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8915793299674988
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.2080078125
+            ],
+            "affinity_probability_binary": [
+                0.30859375
+            ],
+            "model_1_affinity_pred_value": [
+                -0.2080078125
+            ],
+            "model_1_affinity_probability_binary": [
+                0.30859375
+            ],
+            "model_2_affinity_pred_value": [
+                -0.2080078125
+            ],
+            "model_2_affinity_probability_binary": [
+                0.30859375
+            ],
+            "affinity_pic50": [
+                8.46772265625
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9565528631210327
+    ],
+    "iptm_scores": [
+        0.9497233629226685
+    ],
+    "ligand_iptm_scores": [
+        0.9579653143882751
+    ],
+    "protein_iptm_scores": [
+        0.9505729079246521
+    ],
+    "complex_plddt_scores": [
+        0.8770433664321899
+    ],
+    "complex_iplddt_scores": [
+        0.8672094941139221
+    ],
+    "complex_pde_scores": [
+        0.37876322865486145
+    ],
+    "complex_ipde_scores": [
+        0.6651535630226135
+    ],
+    "chains_ptm_scores": [
+        0.9832534193992615,
+        0.9833570122718811,
+        0.9831569194793701,
+        0.9833776950836182,
+        0.9160436987876892
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9832534193992615,
+                "1": 0.9625823497772217,
+                "2": 0.9360679388046265,
+                "3": 0.9557386040687561,
+                "4": 0.7739166021347046
+            },
+            "1": {
+                "0": 0.9620783925056458,
+                "1": 0.9833570122718811,
+                "2": 0.9601262211799622,
+                "3": 0.9297630190849304,
+                "4": 0.7147613763809204
+            },
+            "2": {
+                "0": 0.9315371513366699,
+                "1": 0.9593902826309204,
+                "2": 0.9831569194793701,
+                "3": 0.9634270071983337,
+                "4": 0.7260991930961609
+            },
+            "3": {
+                "0": 0.9569939374923706,
+                "1": 0.9372064471244812,
+                "2": 0.9636346697807312,
+                "3": 0.9833776950836182,
+                "4": 0.7730668783187866
+            },
+            "4": {
+                "0": 0.9579653143882751,
+                "1": 0.9343088269233704,
+                "2": 0.929326593875885,
+                "3": 0.9508131146430969,
+                "4": 0.9160436987876892
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Acoramidis"
+}

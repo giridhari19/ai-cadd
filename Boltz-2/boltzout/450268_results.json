@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.53477962780744,
+        "input_preparation_time_seconds": 0.05545339733362198,
+        "dataloader_setup_time_seconds": 0.019815444014966488,
+        "model_inference_time_seconds": 9.2652045651339,
+        "postprocessing_time_seconds": 0.0013137534260749817,
+        "affinity_prediction_time_seconds": 10.191123087890446,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8806903958320618
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                1.671875
+            ],
+            "affinity_probability_binary": [
+                0.2314453125
+            ],
+            "model_1_affinity_pred_value": [
+                1.671875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.2314453125
+            ],
+            "model_2_affinity_pred_value": [
+                1.671875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.2314453125
+            ],
+            "affinity_pic50": [
+                5.9035625000000005
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9483614563941956
+    ],
+    "iptm_scores": [
+        0.9394358396530151
+    ],
+    "ligand_iptm_scores": [
+        0.9520553946495056
+    ],
+    "protein_iptm_scores": [
+        0.9397659301757812
+    ],
+    "complex_plddt_scores": [
+        0.8660039901733398
+    ],
+    "complex_iplddt_scores": [
+        0.8409767746925354
+    ],
+    "complex_pde_scores": [
+        0.3994690477848053
+    ],
+    "complex_ipde_scores": [
+        0.6964386701583862
+    ],
+    "chains_ptm_scores": [
+        0.9791944026947021,
+        0.9775488376617432,
+        0.9767378568649292,
+        0.9778701066970825,
+        0.9713706970214844
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9791944026947021,
+                "1": 0.9489769339561462,
+                "2": 0.9311891794204712,
+                "3": 0.9426560401916504,
+                "4": 0.5946654677391052
+            },
+            "1": {
+                "0": 0.9492045044898987,
+                "1": 0.9775488376617432,
+                "2": 0.9407780766487122,
+                "3": 0.9263758659362793,
+                "4": 0.5044859647750854
+            },
+            "2": {
+                "0": 0.929835319519043,
+                "1": 0.9394289255142212,
+                "2": 0.9767378568649292,
+                "3": 0.9491042494773865,
+                "4": 0.5347797870635986
+            },
+            "3": {
+                "0": 0.9425543546676636,
+                "1": 0.9274369478225708,
+                "2": 0.9488455057144165,
+                "3": 0.9778701066970825,
+                "4": 0.6080601811408997
+            },
+            "4": {
+                "0": 0.9520553946495056,
+                "1": 0.9329683184623718,
+                "2": 0.9333086013793945,
+                "3": 0.9461434483528137,
+                "4": 0.9713706970214844
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "m-Hydroxyhippuric acid"
+}

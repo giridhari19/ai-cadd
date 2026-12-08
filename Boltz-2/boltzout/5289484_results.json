@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.49958829768002,
+        "input_preparation_time_seconds": 0.2324014212936163,
+        "dataloader_setup_time_seconds": 0.02043793210759759,
+        "model_inference_time_seconds": 9.780716245993972,
+        "postprocessing_time_seconds": 0.0013508549891412258,
+        "affinity_prediction_time_seconds": 10.462786480784416,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8735451698303223
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.71875
+            ],
+            "affinity_probability_binary": [
+                0.265625
+            ],
+            "model_1_affinity_pred_value": [
+                -0.71875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.265625
+            ],
+            "model_2_affinity_pred_value": [
+                -0.71875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.265625
+            ],
+            "affinity_pic50": [
+                9.164375000000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9284636378288269
+    ],
+    "iptm_scores": [
+        0.9172406196594238
+    ],
+    "ligand_iptm_scores": [
+        0.900609016418457
+    ],
+    "protein_iptm_scores": [
+        0.9198995232582092
+    ],
+    "complex_plddt_scores": [
+        0.8626213073730469
+    ],
+    "complex_iplddt_scores": [
+        0.8150514364242554
+    ],
+    "complex_pde_scores": [
+        0.5408986210823059
+    ],
+    "complex_ipde_scores": [
+        1.1324800252914429
+    ],
+    "chains_ptm_scores": [
+        0.9740317463874817,
+        0.970328688621521,
+        0.9720517992973328,
+        0.9716556072235107,
+        0.851044237613678
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9740317463874817,
+                "1": 0.939617931842804,
+                "2": 0.9112080931663513,
+                "3": 0.9161012172698975,
+                "4": 0.5264268517494202
+            },
+            "1": {
+                "0": 0.938890814781189,
+                "1": 0.970328688621521,
+                "2": 0.9136880040168762,
+                "3": 0.9026545286178589,
+                "4": 0.47035926580429077
+            },
+            "2": {
+                "0": 0.9087080359458923,
+                "1": 0.9122911691665649,
+                "2": 0.9720517992973328,
+                "3": 0.9379223585128784,
+                "4": 0.47947925329208374
+            },
+            "3": {
+                "0": 0.9152438640594482,
+                "1": 0.9055867195129395,
+                "2": 0.9372512102127075,
+                "3": 0.9716556072235107,
+                "4": 0.5575634241104126
+            },
+            "4": {
+                "0": 0.900609016418457,
+                "1": 0.879944920539856,
+                "2": 0.888939380645752,
+                "3": 0.896061360836029,
+                "4": 0.851044237613678
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "2'-Deoxy-2'-[(3,5-dimethoxybenzoyl)amino]-N-[(1R)-1,2,3,4-tetrahydro-1-naphthalenyl]adenosine"
+}

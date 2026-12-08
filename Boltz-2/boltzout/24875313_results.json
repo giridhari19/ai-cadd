@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.03005045466125,
+        "input_preparation_time_seconds": 0.11211372399702668,
+        "dataloader_setup_time_seconds": 0.02073253784328699,
+        "model_inference_time_seconds": 9.464921067934483,
+        "postprocessing_time_seconds": 0.0012108027003705502,
+        "affinity_prediction_time_seconds": 10.429403609130532,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8846827745437622
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.578125
+            ],
+            "affinity_probability_binary": [
+                0.416015625
+            ],
+            "model_1_affinity_pred_value": [
+                -0.578125
+            ],
+            "model_1_affinity_probability_binary": [
+                0.416015625
+            ],
+            "model_2_affinity_pred_value": [
+                -0.578125
+            ],
+            "model_2_affinity_probability_binary": [
+                0.416015625
+            ],
+            "affinity_pic50": [
+                8.9725625
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9427120089530945
+    ],
+    "iptm_scores": [
+        0.9373778104782104
+    ],
+    "ligand_iptm_scores": [
+        0.8919755816459656
+    ],
+    "protein_iptm_scores": [
+        0.9434255361557007
+    ],
+    "complex_plddt_scores": [
+        0.8715089559555054
+    ],
+    "complex_iplddt_scores": [
+        0.8288671970367432
+    ],
+    "complex_pde_scores": [
+        0.5690363049507141
+    ],
+    "complex_ipde_scores": [
+        1.1563832759857178
+    ],
+    "chains_ptm_scores": [
+        0.9663518667221069,
+        0.9588814973831177,
+        0.965261697769165,
+        0.9617379307746887,
+        0.8728334307670593
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9663518667221069,
+                "1": 0.952997088432312,
+                "2": 0.9478893876075745,
+                "3": 0.9412981867790222,
+                "4": 0.4828829765319824
+            },
+            "1": {
+                "0": 0.9474727511405945,
+                "1": 0.9588814973831177,
+                "2": 0.9346781373023987,
+                "3": 0.9417136907577515,
+                "4": 0.39877375960350037
+            },
+            "2": {
+                "0": 0.9483522772789001,
+                "1": 0.9418002367019653,
+                "2": 0.965261697769165,
+                "3": 0.953307032585144,
+                "4": 0.5131626725196838
+            },
+            "3": {
+                "0": 0.93752121925354,
+                "1": 0.9445642232894897,
+                "2": 0.9499599933624268,
+                "3": 0.9617379307746887,
+                "4": 0.38771241903305054
+            },
+            "4": {
+                "0": 0.8919755816459656,
+                "1": 0.88188636302948,
+                "2": 0.8906924724578857,
+                "3": 0.8871150612831116,
+                "4": 0.8728334307670593
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "1-[5-Methyl-2-(trifluoromethyl)furan-3-yl]-3-[5-[2-[[6-(1H-1,2,4-triazol-5-ylamino)pyrimidin-4-yl]amino]ethyl]-1,3-thiazol-2-yl]urea"
+}

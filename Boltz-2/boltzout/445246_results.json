@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.340616166125983,
+        "input_preparation_time_seconds": 0.05827381694689393,
+        "dataloader_setup_time_seconds": 0.020650437101721764,
+        "model_inference_time_seconds": 9.307619487401098,
+        "postprocessing_time_seconds": 0.0012871883809566498,
+        "affinity_prediction_time_seconds": 9.950974788051099,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8617434501647949
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                2.4375
+            ],
+            "affinity_probability_binary": [
+                0.234375
+            ],
+            "model_1_affinity_pred_value": [
+                2.4375
+            ],
+            "model_1_affinity_probability_binary": [
+                0.234375
+            ],
+            "model_2_affinity_pred_value": [
+                2.4375
+            ],
+            "model_2_affinity_probability_binary": [
+                0.234375
+            ],
+            "affinity_pic50": [
+                4.85925
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9019652605056763
+    ],
+    "iptm_scores": [
+        0.8851823806762695
+    ],
+    "ligand_iptm_scores": [
+        0.9359133839607239
+    ],
+    "protein_iptm_scores": [
+        0.8839665651321411
+    ],
+    "complex_plddt_scores": [
+        0.8558837175369263
+    ],
+    "complex_iplddt_scores": [
+        0.8358035683631897
+    ],
+    "complex_pde_scores": [
+        0.5483938455581665
+    ],
+    "complex_ipde_scores": [
+        1.117867112159729
+    ],
+    "chains_ptm_scores": [
+        0.9636610746383667,
+        0.9600600004196167,
+        0.9613944888114929,
+        0.958696186542511,
+        0.963233470916748
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9636610746383667,
+                "1": 0.9242674112319946,
+                "2": 0.8763169050216675,
+                "3": 0.8759580850601196,
+                "4": 0.5766488909721375
+            },
+            "1": {
+                "0": 0.9236375093460083,
+                "1": 0.9600600004196167,
+                "2": 0.8710082769393921,
+                "3": 0.8732222318649292,
+                "4": 0.49154186248779297
+            },
+            "2": {
+                "0": 0.8735182285308838,
+                "1": 0.8742820024490356,
+                "2": 0.9613944888114929,
+                "3": 0.9222911596298218,
+                "4": 0.4651442766189575
+            },
+            "3": {
+                "0": 0.8718799352645874,
+                "1": 0.872533917427063,
+                "2": 0.9197757840156555,
+                "3": 0.958696186542511,
+                "4": 0.563004732131958
+            },
+            "4": {
+                "0": 0.9359133839607239,
+                "1": 0.9025821089744568,
+                "2": 0.8981038928031921,
+                "3": 0.9160616397857666,
+                "4": 0.963233470916748
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "2-acetylamino-2-deoxy-b-D-allopyranose"
+}

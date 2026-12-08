@@ -1,0 +1,22 @@
+Prediction of noncovalent interactions for PDB structure 7__NIFURTIMOX_CID_POSE_0_COMPLEX_PROTEIN
+=================================================================================================
+Created on 2026/12/03 using PLIP v3.0.1
+
+If you are using PLIP in your work, please cite:
+Schake,P. Bolz,SN. et al. PLIP 2025: introducing protein–protein interactions to the protein–ligand interaction profiler. Nucl. Acids Res. (10 May 2025), gkaf361. doi: 10.1093/nar/gkaf361
+Analysis was done on model 1.
+
+UNL:Z:1 (UNL) - SMALLMOLECULE
+-----------------------------
+Interacting chain(s): C
+
+
+**pi-Cation Interactions**
++-------+---------+----------+---------------+-----------+-------------+--------------+------+--------+-------------+-----------+--------------------------+-----------------------+------------------------+
+| RESNR | RESTYPE | RESCHAIN | PROT_IDX_LIST | RESNR_LIG | RESTYPE_LIG | RESCHAIN_LIG | DIST | OFFSET | PROTCHARGED | LIG_GROUP | LIG_IDX_LIST             | LIGCOO                | PROTCOO                | 
++=======+=========+==========+===============+===========+=============+==============+======+========+=============+===========+==========================+=======================+========================+
+| 15    | LYS     | C        | 3636          | 1         | UNL         | Z            | 3.40 | 1.88   | True        | Aromatic  | 7080,7081,7082,7083,7084 | 2.981, 2.605, -31.784 | 3.301, -0.734, -32.332 | 
++-------+---------+----------+---------------+-----------+-------------+--------------+------+--------+-------------+-----------+--------------------------+-----------------------+------------------------+
+
+
+

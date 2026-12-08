@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.655298186000437,
+        "input_preparation_time_seconds": 0.0574174290522933,
+        "dataloader_setup_time_seconds": 0.02027695020660758,
+        "model_inference_time_seconds": 9.483098059892654,
+        "postprocessing_time_seconds": 0.0012315856292843819,
+        "affinity_prediction_time_seconds": 10.091633971314877,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8540651202201843
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                1.3671875
+            ],
+            "affinity_probability_binary": [
+                0.22265625
+            ],
+            "model_1_affinity_pred_value": [
+                1.3671875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.22265625
+            ],
+            "model_2_affinity_pred_value": [
+                1.3671875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.22265625
+            ],
+            "affinity_pic50": [
+                6.319156250000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8368047475814819
+    ],
+    "iptm_scores": [
+        0.8057919144630432
+    ],
+    "ligand_iptm_scores": [
+        0.8894616961479187
+    ],
+    "protein_iptm_scores": [
+        0.8029270768165588
+    ],
+    "complex_plddt_scores": [
+        0.866133451461792
+    ],
+    "complex_iplddt_scores": [
+        0.8660503625869751
+    ],
+    "complex_pde_scores": [
+        0.7641982436180115
+    ],
+    "complex_ipde_scores": [
+        2.116006374359131
+    ],
+    "chains_ptm_scores": [
+        0.9487694501876831,
+        0.9567470550537109,
+        0.9453974366188049,
+        0.9560080766677856,
+        0.9468887448310852
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9487694501876831,
+                "1": 0.8420901894569397,
+                "2": 0.837505042552948,
+                "3": 0.7570936679840088,
+                "4": 0.35347914695739746
+            },
+            "1": {
+                "0": 0.8457269072532654,
+                "1": 0.9567470550537109,
+                "2": 0.7817924618721008,
+                "3": 0.8348168134689331,
+                "4": 0.2763083577156067
+            },
+            "2": {
+                "0": 0.8325432538986206,
+                "1": 0.7641059160232544,
+                "2": 0.9453974366188049,
+                "3": 0.8083553314208984,
+                "4": 0.2700307369232178
+            },
+            "3": {
+                "0": 0.7570675611495972,
+                "1": 0.8361088633537292,
+                "2": 0.8143875002861023,
+                "3": 0.9560080766677856,
+                "4": 0.3332942724227905
+            },
+            "4": {
+                "0": 0.8894616961479187,
+                "1": 0.8245029449462891,
+                "2": 0.8360557556152344,
+                "3": 0.8224976062774658,
+                "4": 0.9468887448310852
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Allosamizoline"
+}

@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.176003633998334,
+        "input_preparation_time_seconds": 0.0656151631847024,
+        "dataloader_setup_time_seconds": 0.021130836103111506,
+        "model_inference_time_seconds": 9.756001201923937,
+        "postprocessing_time_seconds": 0.0012912889942526817,
+        "affinity_prediction_time_seconds": 10.330205112230033,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8793236017227173
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                0.1435546875
+            ],
+            "affinity_probability_binary": [
+                0.6484375
+            ],
+            "model_1_affinity_pred_value": [
+                0.1435546875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.6484375
+            ],
+            "model_2_affinity_pred_value": [
+                0.1435546875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.6484375
+            ],
+            "affinity_pic50": [
+                7.98819140625
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9194510579109192
+    ],
+    "iptm_scores": [
+        0.9063661098480225
+    ],
+    "ligand_iptm_scores": [
+        0.9459797739982605
+    ],
+    "protein_iptm_scores": [
+        0.9047008752822876
+    ],
+    "complex_plddt_scores": [
+        0.8725628852844238
+    ],
+    "complex_iplddt_scores": [
+        0.8541594743728638
+    ],
+    "complex_pde_scores": [
+        0.4886007606983185
+    ],
+    "complex_ipde_scores": [
+        0.9452347755432129
+    ],
+    "chains_ptm_scores": [
+        0.9684593081474304,
+        0.9657646417617798,
+        0.9678955078125,
+        0.9673260450363159,
+        0.9179649949073792
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9684593081474304,
+                "1": 0.9345080852508545,
+                "2": 0.8910477161407471,
+                "3": 0.9007861614227295,
+                "4": 0.4676658511161804
+            },
+            "1": {
+                "0": 0.9329932332038879,
+                "1": 0.9657646417617798,
+                "2": 0.8853555917739868,
+                "3": 0.8868361115455627,
+                "4": 0.3915961980819702
+            },
+            "2": {
+                "0": 0.8908129930496216,
+                "1": 0.885083019733429,
+                "2": 0.9678955078125,
+                "3": 0.9339262843132019,
+                "4": 0.4251359701156616
+            },
+            "3": {
+                "0": 0.9016330242156982,
+                "1": 0.8846029043197632,
+                "2": 0.9338638782501221,
+                "3": 0.9673260450363159,
+                "4": 0.4692433476448059
+            },
+            "4": {
+                "0": 0.9459797739982605,
+                "1": 0.9178035855293274,
+                "2": 0.9185075759887695,
+                "3": 0.9411537647247314,
+                "4": 0.9179649949073792
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Bisphenol A"
+}

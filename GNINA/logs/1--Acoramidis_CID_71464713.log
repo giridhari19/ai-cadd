@@ -1,0 +1,28 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: gnina -r 4HIQ.pdb -l sdfs/1--Acoramidis_CID_71464713.sdf --autobox_ligand o--AG10.sdf --autobox_add 10 --cnn_scoring refinement --exhaustiveness 32 -o docked/1--Acoramidis_CID_71464713_out.sdf --seed 320 --log logs/1--Acoramidis_CID_71464713.log
+Using random seed: 320
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1       -1.12        0.51       0.8796      5.814
+    2       -7.17        0.68       0.8564      7.369
+    3       -5.33       -0.42       0.8405      6.815
+    4       -6.06       -0.43       0.7256      7.142
+    5       13.31        0.40       0.7219      5.541
+    6       -6.65       -0.76       0.7051      7.169
+    7       -6.91       -0.63       0.6694      6.990
+    8       13.62        0.86       0.6640      6.417
+    9        8.99        0.08       0.6426      6.227

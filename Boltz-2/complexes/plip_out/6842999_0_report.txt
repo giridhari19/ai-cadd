@@ -1,0 +1,24 @@
+Prediction of noncovalent interactions for PDB structure 6842999_0_PROTEIN
+==========================================================================
+Created on 2026/12/03 using PLIP v3.0.1
+
+If you are using PLIP in your work, please cite:
+Schake,P. Bolz,SN. et al. PLIP 2025: introducing protein–protein interactions to the protein–ligand interaction profiler. Nucl. Acids Res. (10 May 2025), gkaf361. doi: 10.1093/nar/gkaf361
+Analysis was done on model 1.
+
+LIG:E:1 (LIG) - SMALLMOLECULE
+-----------------------------
+Interacting chain(s): A,D
+
+
+**Hydrophobic Interactions**
++-------+---------+----------+-----------+-------------+--------------+------+--------------+---------------+----------------------+-----------------------+
+| RESNR | RESTYPE | RESCHAIN | RESNR_LIG | RESTYPE_LIG | RESCHAIN_LIG | DIST | LIGCARBONIDX | PROTCARBONIDX | LIGCOO               | PROTCOO               | 
++=======+=========+==========+===========+=============+==============+======+==============+===============+======================+=======================+
+| 15    | LYS     | A        | 1         | LIG         | E            | 3.92 | 3893         | 100           | 9.404, 2.088, -7.142 | 10.850, 5.723, -7.382 | 
++-------+---------+----------+-----------+-------------+--------------+------+--------------+---------------+----------------------+-----------------------+
+| 17    | LEU     | D        | 1         | LIG         | E            | 3.77 | 3893         | 3035          | 9.404, 2.088, -7.142 | 7.584, -1.210, -7.025 | 
++-------+---------+----------+-----------+-------------+--------------+------+--------------+---------------+----------------------+-----------------------+
+
+
+

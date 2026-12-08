@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.163038476835936,
+        "input_preparation_time_seconds": 0.048986334819346666,
+        "dataloader_setup_time_seconds": 0.020648926962167025,
+        "model_inference_time_seconds": 8.97492625983432,
+        "postprocessing_time_seconds": 0.0012570591643452644,
+        "affinity_prediction_time_seconds": 10.115756398998201,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8531495332717896
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                2.15625
+            ],
+            "affinity_probability_binary": [
+                0.333984375
+            ],
+            "model_1_affinity_pred_value": [
+                2.15625
+            ],
+            "model_1_affinity_probability_binary": [
+                0.333984375
+            ],
+            "model_2_affinity_pred_value": [
+                2.15625
+            ],
+            "model_2_affinity_probability_binary": [
+                0.333984375
+            ],
+            "affinity_pic50": [
+                5.242875000000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8771349191665649
+    ],
+    "iptm_scores": [
+        0.8494378924369812
+    ],
+    "ligand_iptm_scores": [
+        0.9222514629364014
+    ],
+    "protein_iptm_scores": [
+        0.8477423787117004
+    ],
+    "complex_plddt_scores": [
+        0.8540774583816528
+    ],
+    "complex_iplddt_scores": [
+        0.8188985586166382
+    ],
+    "complex_pde_scores": [
+        0.6010514497756958
+    ],
+    "complex_ipde_scores": [
+        1.4897352457046509
+    ],
+    "chains_ptm_scores": [
+        0.965435802936554,
+        0.9618724584579468,
+        0.9638360738754272,
+        0.9613392353057861,
+        0.9769225120544434
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.965435802936554,
+                "1": 0.9043050408363342,
+                "2": 0.8311591744422913,
+                "3": 0.8284803628921509,
+                "4": 0.5048277974128723
+            },
+            "1": {
+                "0": 0.9038959741592407,
+                "1": 0.9618724584579468,
+                "2": 0.8291146159172058,
+                "3": 0.8272631168365479,
+                "4": 0.4078240990638733
+            },
+            "2": {
+                "0": 0.8297874331474304,
+                "1": 0.8307083249092102,
+                "2": 0.9638360738754272,
+                "3": 0.9003533124923706,
+                "4": 0.4279361963272095
+            },
+            "3": {
+                "0": 0.8263388276100159,
+                "1": 0.826672375202179,
+                "2": 0.9007577300071716,
+                "3": 0.9613392353057861,
+                "4": 0.5198569297790527
+            },
+            "4": {
+                "0": 0.9222514629364014,
+                "1": 0.8676781058311462,
+                "2": 0.8568127751350403,
+                "3": 0.8607171773910522,
+                "4": 0.9769225120544434
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Gluconolactone"
+}

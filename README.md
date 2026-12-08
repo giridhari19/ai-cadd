@@ -10,6 +10,8 @@
   - [AI-based Protein-Ligand Complex Prediction using Boltz-2](#ai-based-proteinligand-complex-prediction-using-boltz-2)
   - [Conformational Ensemble Exploration using BioEmu2](#conformational-ensemble-exploration-using-bioemu2)
 - [Integrated Results](#integrated-results)
+  - [Equol](#equol)
+  - [Cuminyl-HBH](#cuminyl-hbh)
 - [Limitations](#limitations)
 - [Future Directions](#future-directions)
 - [Reproducibility and Technical Documentation](#reproducibility-and-technical-documentation)
@@ -88,6 +90,8 @@ The model generated a ranked list of candidate drugs for ATTRV122I. However, est
 
 These therapies should not all be described as TTR binders: tafamidis is a TTR tetramer stabilizer, whereas patisiran and inotersen reduce TTR production through gene-silencing mechanisms. [[1]](#references)
 
+The full table with the results can be seen under [`attrV122I_ranked_scores.csv`](./TxGNN/attrV122I_ranked_scores.csv)
+
 Some highly ranked entries were large molecules, including recombinant antibodies, which are not straightforward candidates for a small-molecule TTR binding-pocket screen. This was one reason for applying molecular-weight and rotatable-bond filters before ligand preparation. The low ranking of established therapies also highlighted the possible effect of knowledge-graph coverage and connectivity on the predictions; this is discussed further under [Limitations](#limitations).
 
 The locally produced model checkpoint was much smaller than the original pretrained checkpoint released by the TxGNN authors. Checkpoint size alone does not establish that training was incomplete, but it does make a direct comparison with the authors' pretrained model an important future step.
@@ -121,6 +125,8 @@ Two additional candidates were selected for more detailed interaction analysis b
 | 13 | [Cuminyl-HBH (CID 9549223)](https://pubchem.ncbi.nlm.nih.gov/compound/9549223) | 7 | -7.394 | 0.673 | 6.198 | 4.169 | 0.056 |
 
 *Cuminyl-HBH* is used here as a short label for **4-hydroxy-N'-(4-isopropylbenzyl)benzohydrazide**.
+The full table can be viewed in [`combined_result.csv`](./GNINA/docked/combined_result.csv)
+Further analysis into the interactions are made under [Integrated Results](#integrated-results)
 
 #### Observations
 
@@ -156,6 +162,9 @@ However, known binders such as tafamidis and acoramidis did not consistently rec
 
 **Note:** Cuminyl-HBH's affinity probability (0.69531) is slightly below the stated 0.70 threshold. It is therefore a borderline result, not a candidate that passed that cutoff. The IC50 estimates and derived ΔG values are model-derived quantities; the ΔG values were calculated from predicted IC50-like values and are not direct free-energy calculations or experimental measurements.
 
+The full result table can be seen in [`affinities.csv`](./Boltz-2/boltzout/affinities.csv). It also includes more confidence metrics.
+Further analysis into interactions are made under [Integrated Results](#integrated-results)
+
 #### Observations
 
 Unconstrained predictions sometimes placed ligands outside the expected binding pocket, and results for known binders varied between runs. Pocket constraints were therefore introduced to make the predictions more focused. However, some larger ligands became deeply embedded in the tetramer, with predicted contacts extending across three or four protein chains. In some cases, this was accompanied by visible deformation of the protein assembly.
@@ -182,20 +191,20 @@ Although the bias could drive the subunits apart, parameter tuning did not produ
 
 #### Results
 **AG10 (X-Ray Crystal pose from 4HIQ)**
-
+    ![4HIQ-barcode](./Bioemu2/4hiq_interaction_barcode.png)   
 As a control, the 4HIQ structure with its co-crystallized AG10 ligand was analysed. As shown in the interaction barcode, AG10 consistently maintains hydrophobic interactions with LYS15 (77% of 31 frames) & intermittently with LEU110 (47.1% of 31 frames) of both chains A and B. It also forms hydrogen bonds with LYS15 (39% of 31 frames) and intermittently with SER117 (47.5% of 31 frames) of both chains A and B.
 
 **Tafamidis (docking control)**
-
-As a second control, Tafamidis docked with the TTR protein was analysed to validate our docking approach and determine whether pose 1 obtained via GNINA retained favourable interactions. As shown in the interaction barcode, Tafamidis maintains its characteristic salt bridge interaction with LYS15 (70% of 31 frames) of both chains C and D [[14]](#references). It also exhibits hydrophobic interactions with LYS15 (87.5% of 31 frames) and LEU110 (78% of 31 frames) of both chains C and D. Additionally, intermittent hydrogen bonding with LYS15 (38% of 31 frames) of both chains C and D was observed.
+    ![tafamidis-barcode](./Bioemu2/tafamidis_interaction_barcode.png)   
+As a second control, Tafamidis docked with the TTR protein was analysed to validate our docking approach and determine whether pose 1 obtained via GNINA retained favourable interactions. As shown in the interaction barcode, Tafamidis maintains its characteristic salt bridge interaction with LYS15 (70% of 31 frames) of both chains C and D [[14]](#references). It also exhibits hydrophobic interactions with LYS15 (87.5% of 31 frames) and LEU110 (78% of 31 frames) of both chains C and D. Additionally, intermittent hydrogen bonding with LYS15 (38% of 31 frames) of both chains C and D was observed.   
 *Note: The chain IDs differ from those in the original 4HIQ structure because they were renamed during BioEmu2 system preparation. This applies to all docked complexes.*
 
 **Equol**
-
+    ![Equol-barcode](./Bioemu2/equol_interaction_barcode.png)   
 Candidate drug Equol was evaluated next. It shows consistent hydrophobic interactions with LYS15 (88.5% of 31 frames) and LEU110 (97% of 31 frames) of chains C and D. Apart from these interactions, no other consistently observed strong interactions were noted.
 
 **Cuminyl-HBH**
-
+    ![4hydroxy-barcode](./Bioemu2/4hydroxy_interaction_barcode.png)   
 Candidate drug Cuminyl-HBH was evaluated next. It shows intermittent (42% over 31 frames) ionic interactions with LYS15 of chains C and D, along with intermittent hydrophobic interactions with LYS15 (57.5% of 31 frames) and LEU110 (62.5% of 31 frames).
 The presence of these interactions is a promising observation, suggesting that Cuminyl-HBH may be worth further investigation as a potential TTR-binding candidate. However, the intermittent nature of these interactions indicates that their consistency across the sampled conformations is lower than that observed for the control compounds.
 
@@ -277,4 +286,3 @@ Detailed implementation notes, scripts, input preparation steps and parameter se
 12. Trott, O., & Olson, A. J. (2010). [AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading](https://doi.org/10.1002/jcc.21334). *Journal of Computational Chemistry, 31*(2), 455-461.
 13. Microsoft Research. [BioEmu2 documentation: Propagate structures through time](https://github.com/microsoft/bioemu2/blob/main/docs/propagation.md).
 14. Bulawa, C. E., et al. (2012). [Tafamidis, a potent and selective transthyretin kinetic stabilizer that inhibits the amyloid cascade.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3386102/) *Proceedings of the National Academy of Sciences (PNAS), 109(24)*, 9629-9634
-

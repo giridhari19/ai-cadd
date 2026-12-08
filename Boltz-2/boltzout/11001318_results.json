@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.56100486125797,
+        "input_preparation_time_seconds": 0.05955733312293887,
+        "dataloader_setup_time_seconds": 0.020575419068336487,
+        "model_inference_time_seconds": 9.16836200794205,
+        "postprocessing_time_seconds": 0.0013301349245011806,
+        "affinity_prediction_time_seconds": 10.309513960033655,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.9024807214736938
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.044921875
+            ],
+            "affinity_probability_binary": [
+                0.48046875
+            ],
+            "model_1_affinity_pred_value": [
+                -0.044921875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.48046875
+            ],
+            "model_2_affinity_pred_value": [
+                -0.044921875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.48046875
+            ],
+            "affinity_pic50": [
+                8.2452734375
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9672291874885559
+    ],
+    "iptm_scores": [
+        0.9620004892349243
+    ],
+    "ligand_iptm_scores": [
+        0.9647250175476074
+    ],
+    "protein_iptm_scores": [
+        0.9619274139404297
+    ],
+    "complex_plddt_scores": [
+        0.8876007795333862
+    ],
+    "complex_iplddt_scores": [
+        0.8711848258972168
+    ],
+    "complex_pde_scores": [
+        0.3869713246822357
+    ],
+    "complex_ipde_scores": [
+        0.6864892840385437
+    ],
+    "chains_ptm_scores": [
+        0.9844843745231628,
+        0.9831263422966003,
+        0.9833692908287048,
+        0.9836673140525818,
+        0.948190450668335
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9844843745231628,
+                "1": 0.9671154618263245,
+                "2": 0.9534960985183716,
+                "3": 0.9656262397766113,
+                "4": 0.5653297901153564
+            },
+            "1": {
+                "0": 0.9662803411483765,
+                "1": 0.9831263422966003,
+                "2": 0.9646985530853271,
+                "3": 0.9523156881332397,
+                "4": 0.5172968506813049
+            },
+            "2": {
+                "0": 0.9550060629844666,
+                "1": 0.9647197127342224,
+                "2": 0.9833692908287048,
+                "3": 0.9668347239494324,
+                "4": 0.5248376727104187
+            },
+            "3": {
+                "0": 0.9664422869682312,
+                "1": 0.9532183408737183,
+                "2": 0.9669110774993896,
+                "3": 0.9836673140525818,
+                "4": 0.5630937218666077
+            },
+            "4": {
+                "0": 0.9647250175476074,
+                "1": 0.9495000243186951,
+                "2": 0.9458803534507751,
+                "3": 0.9611515998840332,
+                "4": 0.948190450668335
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Tafamidis"
+}

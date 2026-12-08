@@ -1,0 +1,42 @@
+the affinity probability of known inhibitor tafamidis is 0.0.72 at 361.9 nM IC50
+	
+Drug name      CID    confidence IC50 nM	delta G     	affprob
+p-Cumylphenol  11742	0.86961	361.90431	-8.78608	0.78906	0.89945	0.83749	0.83218	0.87913
+Equol          91469	0.89567	615.26541	-8.47172	0.80469	0.96876	0.88777	0.96101	0.87938
+Bisphenol Z    232446	0.87221	250.28654	-9.00453	0.83594	0.84588	0.81899	0.92287	0.861
+
+cumyl and equol are similar candidates to GNINA run
+
+cumyl:
+1x strong h bond ser117, 2x strong A-C hydrophobic bonds
+
+equol:
+1x strong A-C hydrophobic bond, 5x strong inner pocket bonds with 3 chains
+shows its a deep inner pocket binder, interactions are similar to GNINA run
+strongest candidate despite worse IC50 due to good binding probability and better interactions
+
+Bisphenol Z:
+1x strong hydrophobic A-C bond with 1x weak steric clash hydrophobic bond
+
+equol overall best 
+
+NEW
+
+CID      Drug Name           confidence   IC50 nM	delta G     	affprob
+11742	     p-Cumylphenol	0.88346	350.68878	-8.80473	0.77734	0.94105	0.90131	0.89586	0.87992
+24958200	Niraparib	0.88883	283.8736	-8.92994	0.73828	0.90892	0.85999	0.89735	0.88712
+9549223	      4-HYDROXY-	0.86291	455.20091	-8.65021	0.69531	0.89491	0.82255	0.87051	0.86077
+
+
+p-cymyl:
+1x strong a-d hydrophobic 1x weak
+1x strong A-D hydrogen bonding with entrance residues
+
+Niraparib:
+1x strong hydrophobic bond 1x potentially stabilizing hpb
+strong H bonding to d chain
+
+4-hydroxy:
+2x strong hydrophobic a-d bonding 1x weak
+1x strong H bonding
+

@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.75028975913301,
+        "input_preparation_time_seconds": 0.05906652007251978,
+        "dataloader_setup_time_seconds": 0.020341329742223024,
+        "model_inference_time_seconds": 9.39977347617969,
+        "postprocessing_time_seconds": 0.0012004701420664787,
+        "affinity_prediction_time_seconds": 10.268245074898005,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.9061651229858398
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                0.4140625
+            ],
+            "affinity_probability_binary": [
+                0.37890625
+            ],
+            "model_1_affinity_pred_value": [
+                0.4140625
+            ],
+            "model_1_affinity_probability_binary": [
+                0.37890625
+            ],
+            "model_2_affinity_pred_value": [
+                0.4140625
+            ],
+            "model_2_affinity_probability_binary": [
+                0.37890625
+            ],
+            "affinity_pic50": [
+                7.619218750000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.927913248538971
+    ],
+    "iptm_scores": [
+        0.9125350117683411
+    ],
+    "ligand_iptm_scores": [
+        0.9256370663642883
+    ],
+    "protein_iptm_scores": [
+        0.9140032529830933
+    ],
+    "complex_plddt_scores": [
+        0.9045726656913757
+    ],
+    "complex_iplddt_scores": [
+        0.8884966969490051
+    ],
+    "complex_pde_scores": [
+        0.5047945976257324
+    ],
+    "complex_ipde_scores": [
+        1.1232819557189941
+    ],
+    "chains_ptm_scores": [
+        0.978129506111145,
+        0.9765704870223999,
+        0.975223183631897,
+        0.9782924652099609,
+        0.8933559060096741
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.978129506111145,
+                "1": 0.9286171793937683,
+                "2": 0.9130851030349731,
+                "3": 0.9007612466812134,
+                "4": 0.5023764967918396
+            },
+            "1": {
+                "0": 0.9305626153945923,
+                "1": 0.9765704870223999,
+                "2": 0.896945059299469,
+                "3": 0.9245741963386536,
+                "4": 0.3997279405593872
+            },
+            "2": {
+                "0": 0.9123117923736572,
+                "1": 0.8985260128974915,
+                "2": 0.975223183631897,
+                "3": 0.9223558902740479,
+                "4": 0.5072048902511597
+            },
+            "3": {
+                "0": 0.8985600471496582,
+                "1": 0.9203768372535706,
+                "2": 0.9209710359573364,
+                "3": 0.9782924652099609,
+                "4": 0.40149909257888794
+            },
+            "4": {
+                "0": 0.9256370663642883,
+                "1": 0.8884602189064026,
+                "2": 0.9034537672996521,
+                "3": 0.8779772520065308,
+                "4": 0.8933559060096741
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Triclabendazole"
+}

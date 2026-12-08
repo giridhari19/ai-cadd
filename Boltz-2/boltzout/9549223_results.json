@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.90364443231374,
+        "input_preparation_time_seconds": 0.07431061891838908,
+        "dataloader_setup_time_seconds": 0.022043534088879824,
+        "model_inference_time_seconds": 9.590557082090527,
+        "postprocessing_time_seconds": 0.0012402073480188847,
+        "affinity_prediction_time_seconds": 10.213509199675173,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8629104495048523
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.341796875
+            ],
+            "affinity_probability_binary": [
+                0.6953125
+            ],
+            "model_1_affinity_pred_value": [
+                -0.341796875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.6953125
+            ],
+            "model_2_affinity_pred_value": [
+                -0.341796875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.6953125
+            ],
+            "affinity_pic50": [
+                8.6502109375
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8920015692710876
+    ],
+    "iptm_scores": [
+        0.8714534044265747
+    ],
+    "ligand_iptm_scores": [
+        0.8949112296104431
+    ],
+    "protein_iptm_scores": [
+        0.8705095648765564
+    ],
+    "complex_plddt_scores": [
+        0.8607746958732605
+    ],
+    "complex_iplddt_scores": [
+        0.8225549459457397
+    ],
+    "complex_pde_scores": [
+        0.5839930772781372
+    ],
+    "complex_ipde_scores": [
+        1.3376045227050781
+    ],
+    "chains_ptm_scores": [
+        0.9583395719528198,
+        0.9626381397247314,
+        0.9629032015800476,
+        0.9640902280807495,
+        0.8975611925125122
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9583395719528198,
+                "1": 0.8931239247322083,
+                "2": 0.8557749390602112,
+                "3": 0.8500544428825378,
+                "4": 0.4236755967140198
+            },
+            "1": {
+                "0": 0.8985975384712219,
+                "1": 0.9626381397247314,
+                "2": 0.8614209294319153,
+                "3": 0.8437348008155823,
+                "4": 0.30313369631767273
+            },
+            "2": {
+                "0": 0.8606032133102417,
+                "1": 0.858212411403656,
+                "2": 0.9629032015800476,
+                "3": 0.9022277593612671,
+                "4": 0.31518495082855225
+            },
+            "3": {
+                "0": 0.8659304976463318,
+                "1": 0.8480757474899292,
+                "2": 0.9050742983818054,
+                "3": 0.9640902280807495,
+                "4": 0.3911917209625244
+            },
+            "4": {
+                "0": 0.8949112296104431,
+                "1": 0.8531191349029541,
+                "2": 0.8555508255958557,
+                "3": 0.8785317540168762,
+                "4": 0.8975611925125122
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "4-HYDROXY-N'-(4-ISOPROPYLBENZYL)BENZOHYDRAZIDE"
+}

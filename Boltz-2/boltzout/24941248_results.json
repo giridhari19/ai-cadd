@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.154728264082223,
+        "input_preparation_time_seconds": 0.11290581105276942,
+        "dataloader_setup_time_seconds": 0.020333322696387768,
+        "model_inference_time_seconds": 9.673133226111531,
+        "postprocessing_time_seconds": 0.0013630744069814682,
+        "affinity_prediction_time_seconds": 10.344899007119238,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8926548361778259
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.390625
+            ],
+            "affinity_probability_binary": [
+                0.341796875
+            ],
+            "model_1_affinity_pred_value": [
+                -0.390625
+            ],
+            "model_1_affinity_probability_binary": [
+                0.341796875
+            ],
+            "model_2_affinity_pred_value": [
+                -0.390625
+            ],
+            "model_2_affinity_probability_binary": [
+                0.341796875
+            ],
+            "affinity_pic50": [
+                8.716812500000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9194778203964233
+    ],
+    "iptm_scores": [
+        0.9085486531257629
+    ],
+    "ligand_iptm_scores": [
+        0.9248756766319275
+    ],
+    "protein_iptm_scores": [
+        0.9073558449745178
+    ],
+    "complex_plddt_scores": [
+        0.8886812925338745
+    ],
+    "complex_iplddt_scores": [
+        0.8823502659797668
+    ],
+    "complex_pde_scores": [
+        0.6090445518493652
+    ],
+    "complex_ipde_scores": [
+        1.2073001861572266
+    ],
+    "chains_ptm_scores": [
+        0.9570651054382324,
+        0.9548556804656982,
+        0.9551810026168823,
+        0.954003095626831,
+        0.915729284286499
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9570651054382324,
+                "1": 0.9314755797386169,
+                "2": 0.8952664136886597,
+                "3": 0.9041233062744141,
+                "4": 0.5767740607261658
+            },
+            "1": {
+                "0": 0.9310267567634583,
+                "1": 0.9548556804656982,
+                "2": 0.8959206938743591,
+                "3": 0.8894531726837158,
+                "4": 0.5020143389701843
+            },
+            "2": {
+                "0": 0.8932353258132935,
+                "1": 0.8964709639549255,
+                "2": 0.9551810026168823,
+                "3": 0.9314778447151184,
+                "4": 0.511454164981842
+            },
+            "3": {
+                "0": 0.9037453532218933,
+                "1": 0.892137348651886,
+                "2": 0.9304065108299255,
+                "3": 0.954003095626831,
+                "4": 0.5542488098144531
+            },
+            "4": {
+                "0": 0.9248756766319275,
+                "1": 0.913191556930542,
+                "2": 0.9057927131652832,
+                "3": 0.9142473936080933,
+                "4": 0.915729284286499
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "3-[3-chloro-5-(5-{[(1S)-1-phenylethyl]amino}isoxazolo[5,4-c]pyridin-3-yl)phenyl]propan-1-ol"
+}

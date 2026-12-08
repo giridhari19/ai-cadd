@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 20.43468938022852,
+        "input_preparation_time_seconds": 0.17675527604296803,
+        "dataloader_setup_time_seconds": 0.020214141812175512,
+        "model_inference_time_seconds": 9.731937943957746,
+        "postprocessing_time_seconds": 0.0013029607944190502,
+        "affinity_prediction_time_seconds": 10.502797222230583,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8753926157951355
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                0.5546875
+            ],
+            "affinity_probability_binary": [
+                0.35546875
+            ],
+            "model_1_affinity_pred_value": [
+                0.5546875
+            ],
+            "model_1_affinity_probability_binary": [
+                0.35546875
+            ],
+            "model_2_affinity_pred_value": [
+                0.5546875
+            ],
+            "model_2_affinity_probability_binary": [
+                0.35546875
+            ],
+            "affinity_pic50": [
+                7.427406250000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.9223020076751709
+    ],
+    "iptm_scores": [
+        0.9152689576148987
+    ],
+    "ligand_iptm_scores": [
+        0.8520882725715637
+    ],
+    "protein_iptm_scores": [
+        0.923398494720459
+    ],
+    "complex_plddt_scores": [
+        0.8654235005378723
+    ],
+    "complex_iplddt_scores": [
+        0.8135248422622681
+    ],
+    "complex_pde_scores": [
+        0.61019366979599
+    ],
+    "complex_ipde_scores": [
+        1.2332508563995361
+    ],
+    "chains_ptm_scores": [
+        0.9550648927688599,
+        0.9481676816940308,
+        0.9511966705322266,
+        0.9507454037666321,
+        0.8629019260406494
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9550648927688599,
+                "1": 0.9372255206108093,
+                "2": 0.9203663468360901,
+                "3": 0.925676167011261,
+                "4": 0.419765442609787
+            },
+            "1": {
+                "0": 0.9321837425231934,
+                "1": 0.9481676816940308,
+                "2": 0.9233571887016296,
+                "3": 0.9147683382034302,
+                "4": 0.31800925731658936
+            },
+            "2": {
+                "0": 0.9186680912971497,
+                "1": 0.9259997606277466,
+                "2": 0.9511966705322266,
+                "3": 0.9347202181816101,
+                "4": 0.37371569871902466
+            },
+            "3": {
+                "0": 0.9228325486183167,
+                "1": 0.916305661201477,
+                "2": 0.9335725903511047,
+                "3": 0.9507454037666321,
+                "4": 0.44928380846977234
+            },
+            "4": {
+                "0": 0.8520882725715637,
+                "1": 0.8427702188491821,
+                "2": 0.8396540880203247,
+                "3": 0.8469365835189819,
+                "4": 0.8629019260406494
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "Bedaquiline"
+}

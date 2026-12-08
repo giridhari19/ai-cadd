@@ -1,0 +1,28 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: gnina -r 4HIQ.pdb -l sdfs/12--p-Cumylphenol_CID_11742.sdf --autobox_ligand o--AG10.sdf --autobox_add 10 --cnn_scoring refinement --exhaustiveness 32 -o docked/12--p-Cumylphenol_CID_11742_out.sdf --seed 320 --log logs/12--p-Cumylphenol_CID_11742.log
+Using random seed: 320
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1       -0.62       -0.42       0.9312      5.723
+    2       -0.82       -0.69       0.9217      5.242
+    3       -0.86       -0.74       0.8634      4.935
+    4       -1.00       -0.60       0.8323      5.020
+    5       10.75       -0.23       0.7731      5.063
+    6       12.29       -0.69       0.7656      5.425
+    7        1.46       -0.61       0.7497      5.587
+    8       13.74       -0.67       0.7402      5.605
+    9        6.39       -0.79       0.7364      5.853

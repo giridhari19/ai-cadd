@@ -1,0 +1,115 @@
+{
+    "metrics": {
+        "total_time_seconds": 19.9707557358779,
+        "input_preparation_time_seconds": 0.09143235441297293,
+        "dataloader_setup_time_seconds": 0.019732747226953506,
+        "model_inference_time_seconds": 9.525042860768735,
+        "postprocessing_time_seconds": 0.0013070497661828995,
+        "affinity_prediction_time_seconds": 10.331788666080683,
+        "response_construction_time_seconds": 0.0
+    },
+    "confidence_scores": [
+        0.8368052840232849
+    ],
+    "affinities": {
+        "E": {
+            "affinity_pred_value": [
+                -0.59375
+            ],
+            "affinity_probability_binary": [
+                0.40625
+            ],
+            "model_1_affinity_pred_value": [
+                -0.59375
+            ],
+            "model_1_affinity_probability_binary": [
+                0.40625
+            ],
+            "model_2_affinity_pred_value": [
+                -0.59375
+            ],
+            "model_2_affinity_probability_binary": [
+                0.40625
+            ],
+            "affinity_pic50": [
+                8.993875000000001
+            ],
+            "affinity_embedding": null,
+            "model_1_affinity_embedding": null,
+            "model_2_affinity_embedding": null
+        }
+    },
+    "ptm_scores": [
+        0.8079679608345032
+    ],
+    "iptm_scores": [
+        0.7681007981300354
+    ],
+    "ligand_iptm_scores": [
+        0.8231722116470337
+    ],
+    "protein_iptm_scores": [
+        0.7712961435317993
+    ],
+    "complex_plddt_scores": [
+        0.8539813756942749
+    ],
+    "complex_iplddt_scores": [
+        0.8163007497787476
+    ],
+    "complex_pde_scores": [
+        0.8152315616607666
+    ],
+    "complex_ipde_scores": [
+        2.258434295654297
+    ],
+    "chains_ptm_scores": [
+        0.9495260715484619,
+        0.9485070705413818,
+        0.9500918984413147,
+        0.9480047821998596,
+        0.9311692118644714
+    ],
+    "pair_chains_iptm_scores": [
+        {
+            "0": {
+                "0": 0.9495260715484619,
+                "1": 0.863614022731781,
+                "2": 0.7402021884918213,
+                "3": 0.7053350806236267,
+                "4": 0.38086485862731934
+            },
+            "1": {
+                "0": 0.8664833307266235,
+                "1": 0.9485070705413818,
+                "2": 0.7408038973808289,
+                "3": 0.7216656804084778,
+                "4": 0.27755430340766907
+            },
+            "2": {
+                "0": 0.730418860912323,
+                "1": 0.7389357686042786,
+                "2": 0.9500918984413147,
+                "3": 0.865784227848053,
+                "4": 0.2807033658027649
+            },
+            "3": {
+                "0": 0.7103476524353027,
+                "1": 0.7303075790405273,
+                "2": 0.8703256845474243,
+                "3": 0.9480047821998596,
+                "4": 0.3677259683609009
+            },
+            "4": {
+                "0": 0.8231722116470337,
+                "1": 0.740213930606842,
+                "2": 0.7308005094528198,
+                "3": 0.7597779035568237,
+                "4": 0.9311692118644714
+            }
+        }
+    ],
+    "pae": null,
+    "pde": null,
+    "Name": "(+)-Rutamarin alcohol"
+}
